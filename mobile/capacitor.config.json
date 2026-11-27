@@ -1,0 +1,11 @@
+{
+  "appId": "com.quickdoc.app",
+  "appName": "QuickDoc",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

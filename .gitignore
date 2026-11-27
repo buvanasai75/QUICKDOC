@@ -1,0 +1,10 @@
+# NEVER commit secrets
+.env
+*.env
+!.env.example
+!mobile/.env.example
+
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store

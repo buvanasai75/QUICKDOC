@@ -1,0 +1,29 @@
+{
+  "name": "quickdoc-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android / iOS app shell for QuickDoc (Capacitor wrapper around ../public)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "web": "node scripts/prepare-www.js",
+    "add:android": "npm run web && cap add android && node scripts/patch-android.js",
+    "add:ios": "npm run web && cap add ios",
+    "icons": "capacitor-assets generate",
+    "sync": "npm run web && cap sync && node scripts/patch-android.js --if-present",
+    "android": "npm run sync && cap open android",
+    "ios": "npm run sync && cap open ios",
+    "run:android": "npm run sync && cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.2",
+    "@capacitor/core": "^8.5.2",
+    "@capacitor/ios": "^8.5.2",
+    "@capacitor/local-notifications": "^8.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^8.5.2"
+  }
+}
